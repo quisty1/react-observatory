@@ -1,12 +1,41 @@
 # React Observatory
 
+[English](#english) · [Русский](#русский)
+
+## English
+
+An interactive React and Remotion lab. Edit TSX, run a small experiment, inspect what React did, and turn the recording into a video explanation. Eight labs cover batched state updates, closures, effects, keys, memoization, context, Remotion frames and springs.
+
+[Web demo](https://react-observatory-20261016.peachylotus4.chatgpt.site) · [Demo guide](docs/demo-guide.md)
+
+![React Observatory overview](docs/observatory-overview.png)
+
+### Run locally
+
+Use Node.js 22.12+ and npm:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [127.0.0.1:5174](http://127.0.0.1:5174). The app and render server start together; no API key is required. The first MP4 render may download Chrome Headless Shell. The hosted demo includes ready-made videos and interactive labs; use the local version to render a new MP4.
+
+### Try an experiment
+
+In the batching lab, predict what will happen, trigger three updates, and open the trace to compare one repeated snapshot value with the functional update queue. Verify the corrected behavior in Practice, then save the recording or export a video explanation.
+
+The editable code runs in a separate browser iframe. Drafts and recordings live in IndexedDB and can be moved via JSON. The render server receives video brief data and does not execute learner TSX. Use `npm test`, `npm run typecheck`, and `npm run test:e2e` for verification; E2E requires a running dev environment and Google Chrome.
+
+## Русский
+
 **Интерактивная лаборатория React и Remotion: изменить код, увидеть причину, объяснить другим.**
 
 Observatory объединяет живой TSX-редактор, запись событий React, задания с проверкой поведения и создание анимированных видеоразборов. Это самостоятельный образовательный продукт: пользователь исследует конкретную гипотезу и проверяет её небольшим экспериментом.
 
 ![Обзор React Observatory](docs/observatory-overview.png)
 
-## Запуск за минуту
+### Запуск за минуту
 
 Требуется **Node.js 22.12+ и npm**. Проверено на Node.js 24 / macOS Apple Silicon.
 
@@ -19,7 +48,7 @@ npm run dev
 
 Готовое веб-демо: [React Observatory](https://react-observatory-20261016.peachylotus4.chatgpt.site). В нём работают лаборатории, редактор, запись, практика, предпросмотр и готовые видео. Новый MP4 создаётся в полной локальной версии.
 
-## Один законченный сценарий
+### Один законченный сценарий
 
 1. Открыть лабораторию «Три обновления. Один результат.» и предсказать результат.
 2. Нажать «Увеличить трижды»: три вызова передают одно значение из снимка состояния.
@@ -30,7 +59,7 @@ npm run dev
 
 ![Живой TSX и результат](docs/observatory-laboratory.png)
 
-## Восемь лабораторий
+### Восемь лабораторий
 
 | Лаборатория | Наблюдаемое поведение |
 | --- | --- |
@@ -45,7 +74,7 @@ npm run dev
 
 У каждой есть исходный и исправленный код, объяснение, два вопроса, проверка результата взаимодействий и готовое видео. В `examples/` лежат шестнадцать переносимых записей — обе версии каждой лаборатории.
 
-## Возможности
+### Возможности
 
 - Настоящий запуск редактируемого `App.tsx` в отдельном iframe.
 - CodeMirror: подсветка TSX, номера строк, поиск, сворачивание и `⌘/Ctrl+Enter`.
@@ -61,7 +90,7 @@ npm run dev
 - Очередь рендера, прогресс, отмена и восстановление последнего экспорта при возвращении во вкладку.
 - Адаптивный интерфейс, клавиатурный фокус и reduced motion.
 
-## Видеоматериалы
+### Видеоматериалы
 
 `public/videos/` содержит восемь настоящих MP4/H.264, 1920×1080, 30 fps, по 48 секунд. Каждый показывает исходный эксперимент и отдельно контрольную запись исправления. Данные получены автоматизированными действиями в реальном браузере; проверка соответствия записей включена в тесты.
 
@@ -69,7 +98,7 @@ npm run dev
 
 ![Предпросмотр видеоразбора](docs/observatory-video.png)
 
-## Команды
+### Команды
 
 ```bash
 npm run dev           # Интерфейс :5174 + локальный рендер :3002
@@ -88,7 +117,7 @@ npm run format:check  # Проверка форматирования
 
 Для E2E нужен установленный Google Chrome. Видео рендерятся независимо от Vite. Повторный сбор учебных записей: `OBS_CAPTURE=1 npm run test:e2e`, затем `npx tsx scripts/collect-recordings.ts`. Подготовка форматированных исходников из учебных определений: `npm run prepare:labs`.
 
-## Архитектура
+### Архитектура
 
 React 19 · TypeScript · Remotion 4 · Vite · CodeMirror 6 · Babel · Zod · IndexedDB · Express · Onest · JetBrains Mono.
 
@@ -96,7 +125,7 @@ React 19 · TypeScript · Remotion 4 · Vite · CodeMirror 6 · Babel · Zod · 
 
 Подробности: [архитектура](docs/architecture.md), [проверки](docs/verification.md), [показ работодателю](docs/demo-guide.md).
 
-## Границы версии
+### Границы версии
 
 Это индивидуальная лаборатория с локальным хранением. Перенос между браузерами выполняется через JSON. Аккаунтов, совместного редактирования, облачной очереди, записи микрофона и автоматического анализа произвольного кода нет.
 
