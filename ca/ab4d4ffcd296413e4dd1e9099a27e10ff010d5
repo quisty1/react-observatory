@@ -1,0 +1,19 @@
+README.md
+  s_df26f1e1dd54c3::t_1be0af9f6076a5 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "caab4d4ffcd296413e4dd1e9099a27e10ff010d5",
+  "prompts": {},
+  "sessions": {
+    "s_df26f1e1dd54c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b802-2264-7043-9913-c31f273d4b1d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Брагин Ярослав <bragin.yaroslav@zoloto585.ru>"
+    }
+  }
+}
