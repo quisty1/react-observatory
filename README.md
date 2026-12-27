@@ -6,11 +6,7 @@
 
 An interactive React and Remotion lab. Edit TSX, run a small experiment, inspect what React did, and turn the recording into a video explanation. Eight labs cover batched state updates, closures, effects, keys, memoization, context, Remotion frames and springs.
 
-![React experiment dashboard](docs/preview.png)
-
 [Web demo](https://react-observatory-20261016.peachylotus4.chatgpt.site) · [Demo guide](docs/demo-guide.md)
-
-![React Observatory overview](docs/observatory-overview.png)
 
 ### Run locally
 
@@ -35,8 +31,6 @@ The editable code runs in a separate browser iframe. Drafts and recordings live 
 
 Observatory объединяет живой TSX-редактор, запись событий React, задания с проверкой поведения и создание анимированных видеоразборов. Это самостоятельный образовательный продукт: пользователь исследует конкретную гипотезу и проверяет её небольшим экспериментом.
 
-![Обзор React Observatory](docs/observatory-overview.png)
-
 ### Запуск за минуту
 
 Требуется **Node.js 22.12+ и npm**. Проверено на Node.js 24 / macOS Apple Silicon.
@@ -58,8 +52,6 @@ npm run dev
 4. Вернуться, выбрать исправленный вариант и запустить функциональные обновления.
 5. Подтвердить изменение на 3 в разделе «Практика».
 6. Сохранить эксперимент или собрать его видеоразбор с Remotion.
-
-![Живой TSX и результат](docs/observatory-laboratory.png)
 
 ### Восемь лабораторий
 
@@ -97,8 +89,6 @@ npm run dev
 `public/videos/` содержит восемь настоящих MP4/H.264, 1920×1080, 30 fps, по 48 секунд. Каждый показывает исходный эксперимент и отдельно контрольную запись исправления. Данные получены автоматизированными действиями в реальном браузере; проверка соответствия записей включена в тесты.
 
 `observatory-demo.mp4` — минутный обзор самого продукта, собранный в Remotion из шести настоящих экранов приложения. Все видео без озвучки. Сценарий для живого объяснения — в [руководстве демонстрации](docs/demo-guide.md).
-
-![Предпросмотр видеоразбора](docs/observatory-video.png)
 
 ### Команды
 
