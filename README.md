@@ -6,6 +6,8 @@
 
 An interactive React and Remotion lab. Edit TSX, run a small experiment, inspect what React did, and turn the recording into a video explanation. Eight labs cover batched state updates, closures, effects, keys, memoization, context, Remotion frames and springs.
 
+![React experiment dashboard](docs/preview.png)
+
 [Web demo](https://react-observatory-20261016.peachylotus4.chatgpt.site) · [Demo guide](docs/demo-guide.md)
 
 ![React Observatory overview](docs/observatory-overview.png)

@@ -23,11 +23,11 @@
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "react-router-dom": "^7.9.0",
-    "remotion": "4.0.356",
-    "@remotion/player": "4.0.356",
-    "@remotion/renderer": "4.0.356",
-    "@remotion/bundler": "4.0.356",
-    "@remotion/cli": "4.0.356",
+    "remotion": "4.0.551",
+    "@remotion/player": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
     "@babel/standalone": "^7.28.4",
     "@codemirror/lang-javascript": "^6.2.4",
     "@codemirror/view": "^6.38.0",
@@ -54,5 +54,6 @@
     "@types/babel__standalone": "^7.1.9",
     "@playwright/test": "^1.56.0",
     "prettier": "^3.6.2"
-  }
+  },
+  "packageManager": "npm@11.19.0"
 }
